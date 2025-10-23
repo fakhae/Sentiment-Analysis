@@ -1,0 +1,545 @@
+2025-03-16 22:56:14,873 - INFO - Received request: survey_id=12345 text='The check-in process was slow but the meal was excellent.' extra_data=None
+2025-03-16 22:56:14,874 - INFO - Loading Models for the First Time...
+2025-03-16 22:56:35,790 - INFO - Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Airport counter': {'subcategory': 'Processing time', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}}
+2025-03-16 22:59:54,290 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-16 23:00:12,276 - INFO - Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}}
+2025-03-16 23:11:29,602 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-16 23:11:43,578 - INFO - Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}}
+2025-03-17 05:40:48,959 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 05:40:48,960 - INFO - Loading Models for the First Time...
+2025-03-17 05:41:11,415 - INFO - \u2705 Inserted 1 records successfully.
+2025-03-17 05:41:11,416 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}}
+2025-03-17 05:46:28,205 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 05:46:28,205 - INFO - Loading Models for the First Time...
+2025-03-17 05:46:47,432 - INFO - \u2705 Inserted 1 records successfully.
+2025-03-17 05:46:47,432 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}}
+2025-03-17 05:47:18,664 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 05:47:34,656 - INFO - \u2705 Inserted 1 records successfully.
+2025-03-17 05:47:34,657 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}}
+2025-03-17 10:57:34,313 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 10:57:34,314 - INFO - Loading Models for the First Time...
+2025-03-17 10:58:07,329 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 10:58:07,335 - INFO - \u26a0\ufe0f No matching bands found for survey 12345.
+2025-03-17 10:58:07,336 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 12345.'}
+2025-03-17 10:58:47,979 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 10:59:02,502 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 10:59:02,502 - INFO - \u26a0\ufe0f No matching bands found for survey None.
+2025-03-17 10:59:02,502 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey None.'}
+2025-03-17 11:01:02,784 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 11:01:19,841 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:01:19,843 - INFO - \u26a0\ufe0f No matching bands found for survey None.
+2025-03-17 11:01:19,843 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey None.'}
+2025-03-17 11:16:37,296 - INFO - Received request: survey_id=12345 text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 11:16:37,328 - INFO - Loading Models for the First Time...
+2025-03-17 11:16:58,035 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:16:58,037 - INFO - \u26a0\ufe0f No matching bands found for survey 12345.
+2025-03-17 11:16:58,038 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 12345.'}
+2025-03-17 11:18:15,218 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 11:18:31,641 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:18:31,642 - INFO - \u26a0\ufe0f No matching bands found for survey None.
+2025-03-17 11:18:31,642 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey None.'}
+2025-03-17 11:32:34,006 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:32:34,010 - INFO - Loading Models for the First Time...
+2025-03-17 11:32:51,555 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:32:51,564 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:32:51,566 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:33:09,132 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:33:09,133 - INFO - Loading Models for the First Time...
+2025-03-17 11:33:16,929 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 11:33:16,930 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:33:16,930 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:33:18,973 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:33:23,734 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:33:23,735 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:33:23,736 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:33:25,793 - INFO - Received request: survey_id=6952299 text='best flight ever' extra_data={'departure_airport': 'GIZ', 'arrival_airport': 'JED', 'flight_type': 'domestic'}
+2025-03-17 11:33:40,886 - INFO - \u2705 Inserted 6 sentiment records successfully.
+2025-03-17 11:33:40,887 - INFO - \u26a0\ufe0f No matching bands found for survey 6952299.
+2025-03-17 11:33:40,887 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Seat & Comfort': {'subcategory': 'Seat comfort', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Baggage services': {'subcategory': 'Baggage in good condition', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Booking & ticketing through Private Agent': {'subcategory': 'Satisfaction with Prices paid to travel agent', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight entertainment': {'subcategory': 'In-Flight entertainment available', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952299.', 'extra_data': {'departure_airport': 'GIZ', 'arrival_airport': 'JED', 'flight_type': 'domestic'}}
+2025-03-17 11:33:42,927 - INFO - Received request: survey_id=6952299 text='good communication crews' extra_data={'departure_airport': 'GIZ', 'arrival_airport': 'JED', 'flight_type': 'domestic'}
+2025-03-17 11:33:47,627 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:33:47,627 - INFO - \u26a0\ufe0f No matching bands found for survey 6952299.
+2025-03-17 11:33:47,628 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew communication skills', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952299.', 'extra_data': {'departure_airport': 'GIZ', 'arrival_airport': 'JED', 'flight_type': 'domestic'}}
+2025-03-17 11:33:49,672 - INFO - Received request: survey_id=6952299 text='baggage was not good at the end' extra_data={'departure_airport': 'GIZ', 'arrival_airport': 'JED', 'flight_type': 'domestic'}
+2025-03-17 11:34:04,892 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-17 11:34:04,892 - INFO - \u26a0\ufe0f No matching bands found for survey 6952299.
+2025-03-17 11:34:04,892 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Baggage services': {'subcategory': 'Waiting time for baggage delivery', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Boarding/getting into the plane': {'subcategory': 'Boarding bridge condition/cleanliness', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952299.', 'extra_data': {'departure_airport': 'GIZ', 'arrival_airport': 'JED', 'flight_type': 'domestic'}}
+2025-03-17 11:34:06,932 - INFO - Received request: survey_id=6952174 text='there is space issue in the leg' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:34:11,237 - WARNING - \u26a0\ufe0f No valid sentiment records to insert.
+2025-03-17 11:34:11,237 - INFO - \u26a0\ufe0f No matching bands found for survey 6952174.
+2025-03-17 11:34:11,237 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952174.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:34:13,316 - INFO - Received request: survey_id=6952174 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:34:19,276 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 11:34:19,276 - INFO - \u26a0\ufe0f No matching bands found for survey 6952174.
+2025-03-17 11:34:19,276 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952174.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:34:21,333 - INFO - Received request: survey_id=6952174 text='baggage was not good at the end' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:34:37,349 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-17 11:34:37,350 - INFO - \u26a0\ufe0f No matching bands found for survey 6952174.
+2025-03-17 11:34:37,350 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Baggage services': {'subcategory': 'Waiting time for baggage delivery', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Boarding/getting into the plane': {'subcategory': 'Boarding bridge condition/cleanliness', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952174.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:34:39,403 - INFO - Received request: survey_id=6952133 text='best flight ever' extra_data={'departure_airport': 'EAM', 'arrival_airport': 'JED', 'flight_type': 'domestic'}
+2025-03-17 11:34:54,999 - INFO - \u2705 Inserted 6 sentiment records successfully.
+2025-03-17 11:34:54,999 - INFO - \u26a0\ufe0f No matching bands found for survey 6952133.
+2025-03-17 11:34:54,999 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Seat & Comfort': {'subcategory': 'Seat comfort', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Baggage services': {'subcategory': 'Baggage in good condition', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Booking & ticketing through Private Agent': {'subcategory': 'Satisfaction with Prices paid to travel agent', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight entertainment': {'subcategory': 'In-Flight entertainment available', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952133.', 'extra_data': {'departure_airport': 'EAM', 'arrival_airport': 'JED', 'flight_type': 'domestic'}}
+2025-03-17 11:34:57,050 - INFO - Received request: survey_id=6952133 text='good communication crews' extra_data={'departure_airport': 'EAM', 'arrival_airport': 'JED', 'flight_type': 'domestic'}
+2025-03-17 11:35:01,778 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:35:01,778 - INFO - \u26a0\ufe0f No matching bands found for survey 6952133.
+2025-03-17 11:35:01,778 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew communication skills', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952133.', 'extra_data': {'departure_airport': 'EAM', 'arrival_airport': 'JED', 'flight_type': 'domestic'}}
+2025-03-17 11:35:03,819 - INFO - Received request: survey_id=6952133 text='baggage was not good at the end' extra_data={'departure_airport': 'EAM', 'arrival_airport': 'JED', 'flight_type': 'domestic'}
+2025-03-17 11:35:20,053 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-17 11:35:20,054 - INFO - \u26a0\ufe0f No matching bands found for survey 6952133.
+2025-03-17 11:35:20,054 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Baggage services': {'subcategory': 'Waiting time for baggage delivery', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Boarding/getting into the plane': {'subcategory': 'Boarding bridge condition/cleanliness', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952133.', 'extra_data': {'departure_airport': 'EAM', 'arrival_airport': 'JED', 'flight_type': 'domestic'}}
+2025-03-17 11:35:22,084 - INFO - Received request: survey_id=6952122 text='My luggage was damaged during the flight: I have opened the complaint ticket # 720669, Subject:10133 and I am still waiting for the answer' extra_data={'departure_airport': 'JED', 'arrival_airport': 'ULH', 'flight_type': 'domestic'}
+2025-03-17 11:35:38,973 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:35:38,973 - INFO - \u26a0\ufe0f No matching bands found for survey 6952122.
+2025-03-17 11:35:38,974 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Baggage services': {'subcategory': 'Assistance provided', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952122.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'ULH', 'flight_type': 'domestic'}}
+2025-03-17 11:35:41,014 - INFO - Received request: survey_id=6952122 text='good communication crews' extra_data={'departure_airport': 'JED', 'arrival_airport': 'ULH', 'flight_type': 'domestic'}
+2025-03-17 11:35:45,650 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:35:45,650 - INFO - \u26a0\ufe0f No matching bands found for survey 6952122.
+2025-03-17 11:35:45,650 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew communication skills', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952122.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'ULH', 'flight_type': 'domestic'}}
+2025-03-17 11:35:47,708 - INFO - Received request: survey_id=6952122 text='baggage was not good at the end' extra_data={'departure_airport': 'JED', 'arrival_airport': 'ULH', 'flight_type': 'domestic'}
+2025-03-17 11:36:02,947 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-17 11:36:02,947 - INFO - \u26a0\ufe0f No matching bands found for survey 6952122.
+2025-03-17 11:36:02,947 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Baggage services': {'subcategory': 'Waiting time for baggage delivery', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Boarding/getting into the plane': {'subcategory': 'Boarding bridge condition/cleanliness', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952122.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'ULH', 'flight_type': 'domestic'}}
+2025-03-17 11:36:04,978 - INFO - Received request: survey_id=6952104 text='best flight ever' extra_data={'departure_airport': 'JED', 'arrival_airport': 'EAM', 'flight_type': 'domestic'}
+2025-03-17 11:36:19,036 - INFO - \u2705 Inserted 6 sentiment records successfully.
+2025-03-17 11:36:19,036 - INFO - \u26a0\ufe0f No matching bands found for survey 6952104.
+2025-03-17 11:36:19,036 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Seat & Comfort': {'subcategory': 'Seat comfort', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Baggage services': {'subcategory': 'Baggage in good condition', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Booking & ticketing through Private Agent': {'subcategory': 'Satisfaction with Prices paid to travel agent', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight entertainment': {'subcategory': 'In-Flight entertainment available', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952104.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'EAM', 'flight_type': 'domestic'}}
+2025-03-17 11:36:21,085 - INFO - Received request: survey_id=6952104 text='good communication crews' extra_data={'departure_airport': 'JED', 'arrival_airport': 'EAM', 'flight_type': 'domestic'}
+2025-03-17 11:36:25,440 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:36:25,440 - INFO - \u26a0\ufe0f No matching bands found for survey 6952104.
+2025-03-17 11:36:25,440 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew communication skills', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952104.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'EAM', 'flight_type': 'domestic'}}
+2025-03-17 11:36:27,471 - INFO - Received request: survey_id=6952104 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'EAM', 'flight_type': 'domestic'}
+2025-03-17 11:36:32,731 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 11:36:32,732 - INFO - \u26a0\ufe0f No matching bands found for survey 6952104.
+2025-03-17 11:36:32,732 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952104.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'EAM', 'flight_type': 'domestic'}}
+2025-03-17 11:48:44,548 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:48:44,599 - INFO - Loading Models for the First Time...
+2025-03-17 11:48:57,749 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:48:57,750 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:48:57,751 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:48:59,803 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:49:06,665 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 11:49:06,665 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:49:06,665 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:49:08,696 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:49:13,724 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:49:13,725 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:49:13,725 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:58:30,403 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:58:30,403 - INFO - Loading Models for the First Time...
+2025-03-17 11:58:41,895 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:58:41,899 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:58:41,900 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:58:41,951 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:58:49,729 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 11:58:49,729 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:58:49,729 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 11:58:49,733 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 11:58:54,797 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 11:58:54,798 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 11:58:54,798 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 12:07:26,444 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:07:26,445 - INFO - Loading Models for the First Time...
+2025-03-17 12:07:37,530 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:07:37,531 - INFO - \u26a0\ufe0f No matching bands found for survey 6952319.
+2025-03-17 12:07:37,532 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f No matching bands found for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 12:07:50,712 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:07:50,713 - INFO - Loading Models for the First Time...
+2025-03-17 12:07:58,192 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:07:58,196 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:07:58,206 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:08:04,045 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:08:04,045 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:09:51,909 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:09:51,959 - INFO - Loading Models for the First Time...
+2025-03-17 12:10:02,115 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:10:02,117 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:10:03,980 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:10:09,939 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:10:09,940 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:10:12,003 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:10:17,355 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:10:17,356 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:11:18,577 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:11:26,148 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:11:26,149 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:11:28,203 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:11:34,523 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:11:34,524 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:11:36,597 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:11:41,452 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:11:41,452 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:13:41,935 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:13:48,658 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:13:48,659 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:13:50,702 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:13:56,263 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:13:56,263 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:13:58,309 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:14:03,393 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:14:03,393 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:14:48,208 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:14:48,209 - INFO - Loading Models for the First Time...
+2025-03-17 12:14:57,636 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:14:57,637 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:14:59,665 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:15:06,239 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:15:06,240 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:15:08,295 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:15:13,570 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:15:13,571 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:17:16,502 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:17:16,502 - INFO - Loading Models for the First Time...
+2025-03-17 12:17:26,950 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:17:26,951 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:17:29,010 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:17:35,539 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:17:35,540 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:17:37,591 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:17:42,556 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:17:42,557 - ERROR - \u274c Error processing request: local variable 'matched_band' referenced before assignment
+2025-03-17 12:21:36,359 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:21:36,360 - INFO - Loading Models for the First Time...
+2025-03-17 12:21:46,853 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:21:46,866 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:21:46,866 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 12:21:48,915 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:21:55,535 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:21:55,545 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:21:55,545 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 12:21:57,604 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}
+2025-03-17 12:22:02,391 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:22:02,400 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:22:02,401 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'JED', 'arrival_airport': 'RUH', 'flight_type': 'domestic'}}
+2025-03-17 12:25:12,339 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'RUH', 'flight_type': 'international'}
+2025-03-17 12:25:20,593 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:25:20,621 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:25:20,622 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'RUH', 'flight_type': 'international'}}
+2025-03-17 12:25:22,679 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'RUH', 'flight_type': 'international'}
+2025-03-17 12:25:29,828 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:25:29,837 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:25:29,838 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'RUH', 'flight_type': 'international'}}
+2025-03-17 12:25:31,879 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'RUH', 'flight_type': 'international'}
+2025-03-17 12:25:37,610 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:25:37,621 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:25:37,621 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'RUH', 'flight_type': 'international'}}
+2025-03-17 12:26:32,263 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:26:39,391 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:26:39,446 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:26:39,448 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:26:41,496 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:26:48,150 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:26:48,159 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:26:48,159 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:26:50,198 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:26:55,801 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:26:55,813 - INFO - \u2705 Inserted 1 records for survey 6952319.
+2025-03-17 12:26:55,814 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 records for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:31:29,271 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:31:29,271 - INFO - Loading Models for the First Time...
+2025-03-17 12:31:39,672 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:31:39,689 - INFO - \u2705 Inserted 1 record for survey 6952319.
+2025-03-17 12:31:39,690 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u2705 Inserted 1 record for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:31:41,726 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:31:48,896 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:31:48,897 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 12:31:48,898 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:31:50,943 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:31:56,400 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:31:56,401 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 12:31:56,401 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:32:36,271 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:32:44,919 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:32:44,920 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 12:32:44,920 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight entertainment': {'subcategory': 'Selection quality', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:32:46,961 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:32:54,106 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 12:32:54,107 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 12:32:54,107 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 12:32:56,155 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 12:33:01,269 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 12:33:01,270 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 12:33:01,271 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:03:45,792 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:03:45,793 - INFO - Loading Models for the First Time...
+2025-03-17 13:03:59,227 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:03:59,233 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:04:01,331 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:04:08,419 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:04:08,420 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:04:10,477 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:04:16,749 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:04:16,750 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:06:02,836 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:06:11,473 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:06:11,474 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:06:13,508 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:06:21,275 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:06:21,275 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:06:23,320 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:06:31,586 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:06:31,590 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:07:52,147 - INFO - Received request: survey_id=6952319 text='In flight Entertainment is not good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:08:06,088 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:08:06,096 - ERROR - \u274c Error processing request: module 'band_caterer_classifier' has no attribute 'classify_band_and_insert'
+2025-03-17 13:08:25,352 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:08:25,354 - INFO - Loading Models for the First Time...
+2025-03-17 13:08:34,562 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:08:34,578 - INFO - \u2705 Inserted 1 record for survey 6952319.
+2025-03-17 13:08:34,578 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u2705 Inserted 1 record for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:08:36,642 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:08:43,578 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:08:43,578 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 13:08:43,579 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:13:47,567 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:13:54,766 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:13:54,767 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 13:13:54,768 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:13:56,805 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:14:02,510 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:14:02,511 - INFO - \u26a0\ufe0f Band already inserted for survey 6952319.
+2025-03-17 13:14:02,511 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_result': '\u26a0\ufe0f Band already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:19:13,996 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:19:13,997 - INFO - Loading Models for the First Time...
+2025-03-17 13:19:13,997 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 13:19:28,408 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:19:28,458 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-17 13:19:28,460 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:19:30,538 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:19:30,539 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 13:19:37,102 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:19:37,103 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 13:19:37,105 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:23:09,415 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:23:09,416 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 13:23:17,009 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:23:17,010 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 13:23:17,010 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:23:19,071 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:23:19,071 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 13:23:22,011 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:23:22,012 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 13:23:22,012 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:24:16,967 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:24:16,967 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 13:24:25,815 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 13:24:25,816 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 13:24:25,816 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 13:24:27,860 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 13:24:27,860 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 13:24:34,926 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 13:24:34,927 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 13:24:34,927 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:04:11,517 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:04:11,517 - INFO - Loading Models for the First Time...
+2025-03-17 14:04:11,517 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:04:31,261 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 14:04:31,306 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-17 14:04:31,307 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:04:33,413 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:04:33,414 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:04:38,973 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:04:38,973 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 14:04:38,973 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:09:24,522 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:09:24,522 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:09:31,195 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 14:09:31,195 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 14:09:31,195 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:09:33,228 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:09:33,228 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:09:38,373 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:09:38,373 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 14:09:38,373 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:10:59,540 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:10:59,540 - INFO - Loading Models for the First Time...
+2025-03-17 14:10:59,540 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:11:11,318 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 14:11:11,337 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-17 14:11:11,337 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:11:13,378 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:11:13,378 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:11:17,661 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:11:17,661 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 14:11:17,661 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:18:04,726 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 14:18:04,726 - INFO - Loading Models for the First Time...
+2025-03-17 14:18:04,729 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-17 14:18:25,013 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:18:25,037 - INFO - \u2705 Inserted Band & Caterer for survey None.
+2025-03-17 14:18:25,045 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey None.'}
+2025-03-17 14:26:38,035 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 14:26:38,035 - INFO - Loading Models for the First Time...
+2025-03-17 14:26:38,035 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-17 14:26:57,483 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:26:57,483 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-17 14:40:01,550 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-17 14:40:01,553 - INFO - Loading Models for the First Time...
+2025-03-17 14:40:01,553 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-17 14:40:25,675 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:40:25,686 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-17 14:42:36,834 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:42:36,883 - INFO - Loading Models for the First Time...
+2025-03-17 14:42:36,883 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:42:52,402 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 14:42:52,427 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-17 14:42:52,429 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 14:43:06,487 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 14:43:06,489 - INFO - Loading Models for the First Time...
+2025-03-17 14:43:06,490 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 14:43:12,958 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 14:43:12,981 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-17 14:43:12,982 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 15:37:44,526 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 15:37:44,533 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 15:37:57,602 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-17 15:37:57,602 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 15:37:57,604 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-17 15:37:59,677 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-17 15:37:59,677 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-17 15:38:04,962 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-17 15:38:04,962 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-17 15:38:04,962 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-18 12:01:02,597 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-18 12:01:02,664 - INFO - Loading Models for the First Time...
+2025-03-18 12:01:02,664 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-18 12:05:52,968 - INFO - Received request: survey_id=None text='The check-in process was not good enough but the meal was excellent.' extra_data=None
+2025-03-18 12:05:52,968 - INFO - Loading Models for the First Time...
+2025-03-18 12:05:52,968 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-18 12:07:51,415 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-18 12:07:51,431 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Check-In': {'subcategory': 'Processing time', 'sentiment': 'Mildly Dissatisfied', 'sentiment_score': 2}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-19 14:51:40,620 - INFO - Received request: survey_id=None text='meal was very good specially paratha. I like meal very much. Crews are not friendly which create disliking factor. overall flight is very great. transit staff are also available for helping us. quality of sound is very bad, plz fix it' extra_data=None
+2025-03-19 14:51:40,629 - INFO - Loading Models for the First Time...
+2025-03-19 14:51:40,630 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-19 14:58:17,278 - INFO - \u2705 Inserted 5 sentiment records successfully.
+2025-03-19 14:58:17,303 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Transit services': {'subcategory': 'Availability of transit staff', 'sentiment': 'Mildly Satisfied', 'sentiment_score': 4}, 'Inflight entertainment': {'subcategory': 'In-Flight entertainment available', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Seat & Comfort': {'subcategory': 'Seat comfort', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-19 14:58:19,364 - INFO - Received request: survey_id=None text='meal was very good specially paratha. I like meal very much. Crews are not friendly which create disliking factor. overall flight is very great' extra_data=None
+2025-03-19 14:58:19,365 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-19 15:01:31,125 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-19 15:01:31,143 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew attitude and behavior', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Transit services': {'subcategory': 'Transit staff behavior, helpfulness and willingness to assist', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-19 15:37:25,871 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-19 15:37:25,881 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-19 15:38:31,361 - INFO - \u2705 Inserted 2 sentiment records successfully.
+2025-03-19 15:38:31,386 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-19 15:38:31,386 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-19 15:38:33,470 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-19 15:38:33,470 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-19 15:39:26,910 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-19 15:39:26,919 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-19 15:39:26,921 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-19 20:22:46,013 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-19 20:22:46,025 - INFO - Loading Models for the First Time...
+2025-03-19 20:22:46,027 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-19 20:24:02,298 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-19 20:24:02,340 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-19 20:24:02,342 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-19 20:24:04,458 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-19 20:24:04,458 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-19 20:27:06,619 - INFO - Received request: survey_id=None text='meal was very good specially paratha' extra_data=None
+2025-03-19 20:27:06,623 - INFO - Loading Models for the First Time...
+2025-03-19 20:27:06,624 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-19 20:28:25,021 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-19 20:28:25,024 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-19 20:58:17,123 - INFO - Received request: survey_id=None text='meal was very good specially paratha' extra_data=None
+2025-03-19 20:58:17,128 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-19 20:59:36,966 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-19 20:59:37,013 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-19 21:17:33,364 - INFO - Received request: survey_id=None text='meal was very good specially paratha. crew are not helpful. we dislike it' extra_data=None
+2025-03-19 21:17:33,368 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-19 21:18:59,180 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-19 21:18:59,188 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Baggage services': {'subcategory': 'Waiting time for baggage delivery', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-20 11:38:51,553 - INFO - Received request: survey_id=None text='meal was very good specially paratha. crew are not helpful. we dislike it' extra_data=None
+2025-03-20 11:38:51,559 - INFO - Loading Models for the First Time...
+2025-03-20 11:38:51,560 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-20 11:40:53,751 - ERROR - \u274c Error processing request: name 'sentiment_score_map' is not defined
+2025-03-20 11:42:47,149 - INFO - Received request: survey_id=None text='meal was very good specially paratha. crew are not helpful. we dislike it' extra_data=None
+2025-03-20 11:42:47,153 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-20 11:45:16,202 - ERROR - \u274c Error processing request: name 'sentiment_score_map' is not defined
+2025-03-20 11:46:02,806 - INFO - Received request: survey_id=None text='meal was very good specially paratha. crew are not helpful. we dislike it' extra_data=None
+2025-03-20 11:46:02,806 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-20 11:49:31,255 - INFO - Received request: survey_id=None text='meal was very good specially paratha. crew are not helpful. we dislike it' extra_data=None
+2025-03-20 11:49:31,259 - INFO - Loading Models for the First Time...
+2025-03-20 11:49:31,260 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: , Arrival: , Type: 
+2025-03-20 11:51:11,409 - INFO - \u2705 Inserted 3 sentiment records successfully.
+2025-03-20 11:51:11,417 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}, 'Baggage services': {'subcategory': 'Waiting time for baggage delivery', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer classification skipped for text input.'}
+2025-03-20 12:33:14,195 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:33:14,197 - INFO - Loading Models for the First Time...
+2025-03-20 12:33:14,198 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:33:47,714 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:33:47,762 - INFO - \u2705 Inserted Band & Caterer for survey 6952319.
+2025-03-20 12:33:47,764 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:33:49,960 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:33:49,960 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:34:24,598 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:34:24,605 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:34:24,605 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:34:26,711 - INFO - Received request: survey_id=6952310 text='meal was bad' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:34:26,711 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:35:19,416 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:35:19,448 - INFO - \u2705 Inserted Band & Caterer for survey 6952310.
+2025-03-20 12:35:19,464 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u2705 Inserted Band & Caterer for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:35:21,560 - INFO - Received request: survey_id=6952310 text='crew have bad behaviour' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:35:21,560 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:35:49,749 - WARNING - \u26a0\ufe0f No valid sentiment records to insert.
+2025-03-20 12:35:49,768 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:35:49,771 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:35:51,854 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:35:51,854 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:36:32,127 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:36:32,129 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:36:32,131 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:36:34,198 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:36:34,198 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:37:11,814 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:37:11,814 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:37:11,830 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:37:13,888 - INFO - Received request: survey_id=6952310 text='meal was bad' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:37:13,888 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:38:06,601 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:38:06,601 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:38:06,601 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:38:08,660 - INFO - Received request: survey_id=6952310 text='crew have bad behaviour' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:38:08,660 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:38:35,174 - WARNING - \u26a0\ufe0f No valid sentiment records to insert.
+2025-03-20 12:38:35,203 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:38:35,203 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:38:37,271 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:38:37,271 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:39:18,540 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:39:18,555 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:39:18,558 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:39:20,676 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:39:20,676 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:40:00,388 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:40:00,394 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:40:00,396 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:40:02,484 - INFO - Received request: survey_id=6952310 text='meal was bad' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:40:02,484 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:40:54,613 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:40:54,644 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:40:54,660 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:40:56,843 - INFO - Received request: survey_id=6952310 text='crew have bad behaviour' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:40:56,843 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:41:22,136 - WARNING - \u26a0\ufe0f No valid sentiment records to insert.
+2025-03-20 12:41:22,150 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:41:22,153 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:41:24,214 - INFO - Received request: survey_id=6952319 text='meal was fantastic' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:41:24,214 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:42:54,714 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:42:54,724 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:42:54,724 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Food and beverage quality', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:42:56,870 - INFO - Received request: survey_id=6952319 text='crew is very good' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:42:56,870 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:43:37,314 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:43:37,314 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952319.
+2025-03-20 12:43:37,325 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight crew services': {'subcategory': 'Cabin crew helpfulness and willingness to assist guests', 'sentiment': 'Highly Satisfied', 'sentiment_score': 5}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952319.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:43:39,423 - INFO - Received request: survey_id=6952310 text='meal was bad' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:43:39,424 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:44:31,687 - INFO - \u2705 Inserted 1 sentiment records successfully.
+2025-03-20 12:44:31,687 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:44:31,696 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {'Inflight food & beverages': {'subcategory': 'Meal taste', 'sentiment': 'Highly Dissatisfied', 'sentiment_score': 1}}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
+2025-03-20 12:44:33,780 - INFO - Received request: survey_id=6952310 text='crew have bad behaviour' extra_data={'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}
+2025-03-20 12:44:33,780 - INFO - \U0001f7e2 Debug: Extracted Data \u2192 Departure: LHR, Arrival: MAN, Type: international
+2025-03-20 12:45:01,375 - WARNING - \u26a0\ufe0f No valid sentiment records to insert.
+2025-03-20 12:45:01,386 - INFO - \u26a0\ufe0f Band & Caterer already inserted for survey 6952310.
+2025-03-20 12:45:01,388 - INFO - \u2705 Response: {'message': 'Processing completed', 'result': {}, 'bands_caterers_result': '\u26a0\ufe0f Band & Caterer already inserted for survey 6952310.', 'extra_data': {'departure_airport': 'LHR', 'arrival_airport': 'MAN', 'flight_type': 'international'}}
